@@ -6,7 +6,7 @@
     {
       "name": "cc-harness",
       "description": "Six portable harness skills distilled from a CC-style coding agent: dream-memory, memory-extractor, verification-gate, swarm-coordinator, structured-context-compressor, kairos-lite. The parts that separate a fun demo from a stable toolchain.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "author": { "name": "LearnPrompt", "url": "https://github.com/LearnPrompt" },
       "source": "./",
       "category": "productivity",

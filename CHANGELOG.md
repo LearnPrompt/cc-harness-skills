@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.1] - 2026-07-10
+
+- docs: add Chinese README (README.zh.md) with bilingual cross-links (8b8fac2)
+- docs: move quick start install to top, unify footer with workshop link (0af62d7)
+- chore: add CHANGELOG (552175a)
+
 ## [0.2.0] - 2026-06-13
 
 - fix: family signature bar single-line layout; add Skillrush Town / Irasutoya sibling links (c35a0da)
