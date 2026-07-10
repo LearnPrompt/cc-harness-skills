@@ -9,6 +9,65 @@
 
 Portable agent skills distilled from a publicly mirrored `CC` coding-agent codebase, then rewritten so they can be installed in `Claude Code`, `Codex`, and `OpenClaw` without depending on private runtime internals.
 
+## Quick Start
+
+One-line install (any skills-compatible agent):
+
+```bash
+# all six skills
+npx skills add LearnPrompt/cc-harness-skills -g
+
+# or a single skill
+npx skills add LearnPrompt/cc-harness-skills -s verification-gate -g
+```
+
+Run the basic bundle checks first:
+
+```bash
+bash ./skills/check_all.sh
+```
+
+Or copy one skill into a host runtime manually:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R ./skills/dream-memory ~/.claude/skills/
+```
+
+Then invoke it in `Claude Code`:
+
+```text
+Use /dream-memory to consolidate the memory directory before we continue.
+```
+
+```bash
+mkdir -p ~/.codex/skills
+cp -R ./skills/dream-memory ~/.codex/skills/
+```
+
+Then invoke it in `Codex`:
+
+```text
+Use /dream-memory and consolidate recent memory files into one stable index.
+```
+
+```bash
+mkdir -p ~/.openclaw/workspace/skills
+cp -R ./skills/dream-memory ~/.openclaw/workspace/skills/
+```
+
+Then check it in `OpenClaw`:
+
+```bash
+openclaw skills info dream-memory
+```
+
+Publish to ClawHub after checks:
+
+```bash
+bash ./skills/publish_all.sh 0.1.0
+```
+
 This repo is not a source dump. It is a cleaned skill pack:
 
 - prompts extracted into reusable templates
@@ -74,65 +133,6 @@ If you only try three things, try these first:
 
 That gives you one memory workflow, one quality gate, and one continuation artifact. It is the fastest way to feel whether this repo is useful.
 
-## Quick Start
-
-Run the basic bundle checks first:
-
-```bash
-bash ./skills/check_all.sh
-```
-
-One-line install (any skills-compatible agent):
-
-```bash
-# all six skills
-npx skills add LearnPrompt/cc-harness-skills -g
-
-# or a single skill
-npx skills add LearnPrompt/cc-harness-skills -s verification-gate -g
-```
-
-Or copy one skill into a host runtime manually:
-
-```bash
-mkdir -p ~/.claude/skills
-cp -R ./skills/dream-memory ~/.claude/skills/
-```
-
-Then invoke it in `Claude Code`:
-
-```text
-Use /dream-memory to consolidate the memory directory before we continue.
-```
-
-```bash
-mkdir -p ~/.codex/skills
-cp -R ./skills/dream-memory ~/.codex/skills/
-```
-
-Then invoke it in `Codex`:
-
-```text
-Use /dream-memory and consolidate recent memory files into one stable index.
-```
-
-```bash
-mkdir -p ~/.openclaw/workspace/skills
-cp -R ./skills/dream-memory ~/.openclaw/workspace/skills/
-```
-
-Then check it in `OpenClaw`:
-
-```bash
-openclaw skills info dream-memory
-```
-
-Publish to ClawHub after checks:
-
-```bash
-bash ./skills/publish_all.sh 0.1.0
-```
-
 ## Release Docs
 
 - Publisher guide: [`skills/README.md`](/Users/carl/Downloads/codegod/skills/README.md)
@@ -183,6 +183,6 @@ Internal working notes and non-publishable local experiments still live under `.
 
 [Luban · skill polishing](https://github.com/LearnPrompt/luban-skill) · [Paoding · blogger distilling](https://github.com/LearnPrompt/paoding-skill) · [Cailun · chat-to-page](https://github.com/LearnPrompt/cailun-skill) · [Afu · LLM todo](https://github.com/LearnPrompt/afu-llm-todo) · [AI News Radar · zero-API](https://github.com/LearnPrompt/ai-news-radar) · [Skillrush Town · ClawHub daily](https://github.com/LearnPrompt/skillrush-town) · [Irasutoya Illustrations](https://github.com/LearnPrompt/carl-irasutoya-illustrations) · [Humanize PPT](https://github.com/LearnPrompt/humanize-ppt) · [CC Harness](https://github.com/LearnPrompt/cc-harness-skills)
 
-<sub>WeChat「卡尔的AI沃茨」 · [X @aiwarts](https://x.com/aiwarts) · [learnprompt.pro](https://www.learnprompt.pro)</sub>
+<sub>公众号「卡尔的AI沃茨」 · X @aiwarts · <a href="https://learnprompt.pro/workshop/">learnprompt.pro/workshop</a></sub>
 
 </div>
