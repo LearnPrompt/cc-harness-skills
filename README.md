@@ -1,3 +1,5 @@
+<sub>🌐 English · <a href="README.zh.md">中文</a></sub>
+
 # CC Harness Skills
 
 > *"The parts that separate a fun demo from a stable toolchain: memory, compression, verification, routing, proactive jobs."*
